@@ -1,0 +1,10 @@
+.terraform/
+.terraform.lock.hcl
+*.tfvars
+*.tfstate
+*.tfstate.backup
+
+ansible/inventory/*.retry
+ansible/inventory/*.json
+
+*.log
